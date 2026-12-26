@@ -17,6 +17,7 @@
 | [dependency-pr-release-summary](skills/dependency-pr-release-summary/) | Renovate などの依存更新 PR を、リポジトリ上の差分だけでなく上流アプリケーションのリリース影響まで含めて要約する |
 | [misskey-upgrade](skills/misskey-upgrade/) | Misskey の upstream 取り込み・リリースと、PKE の設定対応・Flux 本番反映を進める |
 | [okf](skills/okf/) | Open Knowledge Format v0.2（YAML frontmatter を持つ Markdown のナレッジバンドル）の作成・検証・利用 |
+| [pke-alert-triage](skills/pke-alert-triage/) | PKE（`natsume` / `meruto`）の Alertmanager アラートを `hermes-vm` Outpost 上で調査・原因特定し、明確な不具合なら Draft PR 作成まで実行する SRE トリアージ |
 
 ## 配置
 
